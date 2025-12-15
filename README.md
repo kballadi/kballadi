@@ -1,13 +1,13 @@
 # Hi, I'm Kalyan Alladi 👋
 
-I'm a software engineer with a focus on building reliable, scalable systems and delightful developer experiences. I enjoy solving hard problems, automating repetitive work, and learning new technologies.
+I'm a software devloper with a focus on building reliable, scalable systems and delightful developer experiences. I enjoy working on UI/UX, automating repetitive work, and learning new technologies.
 
 ---
 
 ## 🔭 What I do
 - Design and build back-end services and APIs
-- Develop full-stack web applications
-- Automate CI/CD and infrastructure workflows
+- Develop full-stack Desktop and Web applications
+- Automate CI/CD using GitHub actions, understanding the other pipeline like Azure Pipeline as well.
 - Mentor teammates and improve engineering practices
 
 ---
@@ -15,7 +15,7 @@ I'm a software engineer with a focus on building reliable, scalable systems and 
 ## 🛠️ Tech expertise
 - Languages: C#, Python, JavaScript, Java
 - Frontend: WPF, React, HTML, CSS
-- Backend: ASP.NET Core, FastAPI, gRPC
+- Backend: ASP.NET Core, Flask API, FastAPI, gRPC
 - Databases: PostgreSQL, MySQL
 - Cloud & Infra: Azure (VM,RG,Azure Functions, Web Apps), Docker, Kubernetes
 - CI/CD & DevOps: GitHub Actions, Terraform, Helm, Prometheus
@@ -35,8 +35,6 @@ I'm a software engineer with a focus on building reliable, scalable systems and 
 - PSM32 — Medical Diagnosis Application, WPF,MVVM, C#, ASP.NET Core, .NET 8. Rich UI/UX built application with 35% improvement in performance.
 - Tetras — Micorservice based application for inhouse use automated CI/CD pipeline using Docker, GitHub Actions, K8s.
 
-(Replace the above placeholders with your real projects, links, and short outcomes / metrics.)
-
 ---
 
 ## 📫 Contact
@@ -47,5 +45,7 @@ I'm a software engineer with a focus on building reliable, scalable systems and 
 ---
 
 ## ⚡ Fun facts
-- I love optimizing for developer productivity and developer DX.
+- I am a passionate wildlife photograppher and in free time I go out for a safaris. you can check my IG @kalyanwildlife
+- I love upskilling in AI landscape. Currently gaining hands-on on AI Agent and RAG using Python
+- I love learning new things to keep myself enagaing. Currently learning German language
 - I enjoy reading about distributed systems and cloud-native patterns.
